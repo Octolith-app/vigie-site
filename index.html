@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigie : vos stats au même endroit</title>
+<meta name="description" content="Vigie est une application Windows qui réunit vos statistiques YouTube, TikTok, App Store et Google Play.">
+<style>
+:root { color-scheme: light dark; --fond: light-dark(#fff, #0d1526); --encre: light-dark(#10172b, #e9edf7); --doux: light-dark(#59617a, #a3aec8); --trait: light-dark(#dfe2ea, #26314a); --lien: light-dark(#143c9e, #8fb1ff); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif; }
+header { background: #143c9e; color: #fff; }
+header > div, main, footer { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem; }
+header > div { padding-block: 3.5rem; }
+.marque { display: flex; align-items: center; gap: .6rem; margin: 0 0 1.5rem; font-weight: 600; }
+.marque::before { content: ""; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #ffc400; }
+h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; text-wrap: balance; }
+header p:last-child { margin: 0; }
+h2 { margin: 2.5rem 0 .5rem; font-size: 1.35rem; line-height: 1.3; }
+main h2:first-child { margin-top: .5rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--lien); }
+footer { border-top: 1px solid var(--trait); color: var(--doux); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <p class="marque">Vigie</p>
+    <h1>Vos stats au même endroit</h1>
+    <p>Vigie est une application Windows. Elle réunit dans une seule fenêtre vos statistiques YouTube, TikTok, App Store et Google Play.</p>
+  </div>
+</header>
+<main>
+  <h2>Ce que fait Vigie</h2>
+  <ul>
+    <li><strong>YouTube :</strong> vues, temps de visionnage, abonnés, vidéos, commentaires et revenus estimés si la chaîne est monétisée.</li>
+    <li><strong>TikTok :</strong> abonnés, vidéos, vues, mentions J’aime, partages et nombre de commentaires.</li>
+    <li><strong>App Store et Google Play :</strong> téléchargements, ventes et avis.</li>
+    <li><strong>Réponses :</strong> vous pouvez répondre depuis Vigie aux commentaires YouTube et aux avis de vos applications.</li>
+  </ul>
+
+  <h2>Pourquoi Vigie demande l’accès à votre compte Google</h2>
+  <p>Pour afficher les chiffres de votre chaîne YouTube, Vigie a besoin de votre accord. Elle lit vos vidéos, vos statistiques, vos revenus estimés et les commentaires reçus. Elle ne publie qu’une seule chose : les réponses que vous écrivez et envoyez vous-même.</p>
+  <p>Vous pouvez retirer cet accès à tout moment depuis <a href="https://myaccount.google.com/permissions">votre compte Google</a>.</p>
+
+  <h2>Vos données restent sur votre ordinateur</h2>
+  <p>Vigie n’a pas de serveur. L’application interroge directement chaque plateforme et enregistre les résultats sur votre PC. Elle ne contient ni publicité, ni outil de mesure d’audience.</p>
+  <p>Le détail est dans les <a href="confidentialite.html">règles de confidentialité</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Vigie est un projet personnel. Pour toute question : <a href="mailto:0ctopod3105@gmail.com">0ctopod3105@gmail.com</a>.</p>
+</main>
+<footer>
+  <a href="confidentialite.html">Règles de confidentialité</a>, <a href="conditions.html">conditions d’utilisation</a>
+</footer>
+</body>
+</html>
