@@ -39,6 +39,7 @@ footer { border-top: 1px solid var(--trait); color: var(--doux); }
   <ul>
     <li>Vigie est une application Windows qui affiche vos propres statistiques.</li>
     <li>Vos données sont enregistrées sur votre ordinateur. Vigie n’a pas de serveur et son développeur ne les reçoit pas.</li>
+    <li>Si vous activez les traductions, le texte des commentaires et des avis est envoyé à Anthropic, l’éditeur de l’IA Claude. Cette fonction est désactivée par défaut.</li>
     <li>Vos données ne sont ni vendues, ni utilisées pour la publicité, ni utilisées pour entraîner une intelligence artificielle.</li>
   </ul>
 
@@ -46,9 +47,11 @@ footer { border-top: 1px solid var(--trait); color: var(--doux); }
   <p>Quand vous connectez votre compte Google, Vigie lit :</p>
   <ul>
     <li>le nom, le lien, l’image et le nombre d’abonnés de votre chaîne ;</li>
-    <li>vos vidéos : titre, miniature, date, vues, mentions J’aime et nombre de commentaires ;</li>
+    <li>vos vidéos : titre, miniature, date, durée, vues, mentions J’aime et nombre de commentaires ;</li>
+    <li>pour chaque vidéo : part et durée regardées en moyenne, abonnés gagnés, partages et moments où le public arrête de regarder ;</li>
+    <li>votre audience, sous forme de totaux : provenance des vues, pays, appareils, tranches d’âge et formats regardés. YouTube ne donne aucun nom ;</li>
     <li>vos statistiques par jour : vues, temps de visionnage et revenus estimés si la chaîne est monétisée ;</li>
-    <li>les commentaires reçus sur votre chaîne : nom affiché de l’auteur, texte, date et votre réponse éventuelle.</li>
+    <li>les commentaires reçus sur votre chaîne : nom affiché de l’auteur, texte, date et réponses, dont les vôtres.</li>
   </ul>
 
   <h2>Les autorisations Google demandées</h2>
@@ -58,13 +61,13 @@ footer { border-top: 1px solid var(--trait); color: var(--doux); }
     <dt><code>youtube.force-ssl</code></dt>
     <dd>Lire les commentaires et publier vos réponses. Google accorde avec cette autorisation des droits plus larges sur la chaîne. Vigie ne s’en sert que pour ces deux usages, et ne publie une réponse que si vous l’avez écrite et envoyée.</dd>
     <dt><code>yt-analytics.readonly</code></dt>
-    <dd>Lire vos vues et votre temps de visionnage par jour.</dd>
+    <dd>Lire vos vues, votre temps de visionnage, les statistiques de vos vidéos et de votre audience.</dd>
     <dt><code>yt-analytics-monetary.readonly</code></dt>
     <dd>Lire vos revenus estimés.</dd>
   </dl>
 
   <h2>Les données TikTok que Vigie lit</h2>
-  <p>Quand vous connectez votre compte TikTok, Vigie lit votre nom affiché, votre pseudo, votre image de profil, vos nombres d’abonnés, de mentions J’aime et de vidéos, ainsi que vos vidéos publiques : titre, miniature, lien, date, vues, mentions J’aime, partages et nombre de commentaires. Vigie ne publie rien sur TikTok.</p>
+  <p>Quand vous connectez votre compte TikTok, Vigie lit votre nom affiché, votre pseudo, votre image de profil, vos nombres d’abonnés, de mentions J’aime et de vidéos, ainsi que vos vidéos publiques : titre, miniature, lien, date, durée, vues, mentions J’aime, partages et nombre de commentaires. Vigie ne publie rien sur TikTok.</p>
   <dl>
     <dt><code>user.info.basic</code></dt>
     <dd>Lire votre nom affiché et votre image de profil.</dd>
@@ -79,10 +82,20 @@ footer { border-top: 1px solid var(--trait); color: var(--doux); }
   <h2>Les autres plateformes</h2>
   <p>Si vous les connectez, Vigie lit aussi vos statistiques App Store et Google Play, ainsi que les avis laissés sur vos applications. Ces données suivent les mêmes règles.</p>
 
+  <h2>Les traductions et réponses proposées par Claude</h2>
+  <p>Cette fonction est facultative. Elle ne marche que si vous collez votre propre clé Anthropic dans la page Sources. Vigie envoie alors à Anthropic, directement depuis votre PC :</p>
+  <ul>
+    <li>le texte des commentaires et des avis à traiter, avec les réponses déjà échangées ;</li>
+    <li>le titre de la vidéo ou de l’application concernée, et la note de l’avis ;</li>
+    <li>jusqu’à 15 de vos réponses passées, pour imiter votre ton.</li>
+  </ul>
+  <p>Vigie n’envoie ni le nom des auteurs, ni vos statistiques, ni vos accès. Un nom écrit dans le texte d’un commentaire part avec ce texte. Claude renvoie une traduction et des propositions de réponse, enregistrées sur votre PC. Aucune n’est publiée sans votre action.</p>
+  <p>Ces envois suivent les <a href="https://www.anthropic.com/legal/commercial-terms">conditions commerciales d’Anthropic</a>, qui excluent l’entraînement de ses modèles avec ces contenus. Pour arrêter, cliquez sur « Retirer » sous « Traductions et réponses » : la clé est effacée et plus rien n’est envoyé.</p>
+
   <h2>Où sont enregistrées vos données</h2>
   <p>Tout est enregistré sur votre PC, dans le dossier <code>%APPDATA%\Vigie\donnees</code>.</p>
   <ul>
-    <li>Vos accès (identifiants de connexion aux plateformes) sont chiffrés. La clé de chiffrement est protégée par votre session Windows.</li>
+    <li>Vos accès (identifiants de connexion aux plateformes et clé Anthropic) sont chiffrés. La clé de chiffrement est protégée par votre session Windows.</li>
     <li>Les statistiques, les commentaires et les avis ne sont pas chiffrés. Une personne qui a accès à votre session Windows peut les lire.</li>
   </ul>
   <p>Vigie utilise un cookie technique, limité à sa propre fenêtre sur votre PC. Il ne sert pas à vous suivre.</p>
@@ -91,7 +104,8 @@ footer { border-top: 1px solid var(--trait); color: var(--doux); }
   <p>Vigie se connecte directement, depuis votre PC :</p>
   <ul>
     <li>aux services de Google, TikTok et Apple, pour lire vos données, charger les images et envoyer vos réponses ;</li>
-    <li>à <code>open.er-api.com</code>, pour obtenir les taux de change. Aucune de vos statistiques ne lui est envoyée.</li>
+    <li>à <code>open.er-api.com</code>, pour obtenir les taux de change. Aucune de vos statistiques ne lui est envoyée ;</li>
+    <li>à Anthropic, seulement si vous avez activé les traductions.</li>
   </ul>
   <p>Comme pour toute connexion à Internet, ces services voient votre adresse IP. Vigie ne transmet vos données à personne d’autre.</p>
 
